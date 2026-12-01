@@ -55,7 +55,9 @@ async function addDish() {
     const message = document.createElement("p");
     message.className ="alert alert-success";
     message.textContent = `Added ${newDish.name} as recipe #${newDish.id} (practice server: not really saved)`;
-    savedArea.append
+    savedArea.appendChild(message);
+
+    dishInput.value = "";
 }
 
 
